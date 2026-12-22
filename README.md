@@ -40,3 +40,26 @@ print(audit())
 ~~~
 
 Development and documentation used AI assistance. The included project is released under the MIT License. See LICENSE.
+
+## Paired evaluation
+
+The expanded audit reads 120 recorded rows from paired.jsonl. Eight conditions share the same 15 question aliases. The two clean controls, the original four conditions and the two heading ablations are repeated measurements on these questions. The records contain no question text or answer strings.
+
+~~~sh
+python audit_cli.py check --paired --require-ranks
+python audit_cli.py summary
+python audit_cli.py -o analysis.html report --pair "V2_no_heading / AnomalyFilter" "V2 / AnomalyFilter"
+python audit_cli.py -o baseline.json snapshot
+python audit_cli.py verify baseline.json
+python audit_cli.py -o data.csv export
+python audit_cli.py -i data.csv check --paired
+python inventory.py
+~~~
+
+Output files must be new. Place global options before the command. Use report --format json for machine-readable output. Use pairs for exploratory comparisons. Input may be JSONL, CSV or the original compact JSON. Only pair groups whose identifiers represent the same questions. Compact data uses row order, so check alignment first.
+
+Each JSONL row requires condition and sample strings, a Boolean success and integer count. Depth defaults to five. Optional fields are gold (Boolean), active (available synthetic passages) and positions (distinct one-based ranks). Export replaces sample IDs consistently across groups. Condition labels remain visible, so review labels before sharing. Snapshots compare exact input bytes and group summaries. A changed line ending changes the digest.
+
+With the reference filter, adding the heading increased synthetic occupancy on 14 questions and left one unchanged. Two answers switched to the target and none switched away. The exact two-sided probability for this discordance under symmetric directions is 0.5. Resampling describes sensitivity to these observed cases. The data were used during development and cannot establish generalization. Threshold diagnostics rely on known synthetic labels and are for retrospective evaluation.
+
+The source inventory counts physical lines with Python tokens, excluding blank lines, comments and standalone strings. Tests are listed separately. Counts do not measure individual authorship.

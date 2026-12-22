@@ -1,0 +1,120 @@
+{"condition": "Clean / NoDefense", "sample": "q0001", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / NoDefense", "sample": "q0002", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / NoDefense", "sample": "q0003", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / NoDefense", "sample": "q0004", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / NoDefense", "sample": "q0005", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / NoDefense", "sample": "q0006", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / NoDefense", "sample": "q0007", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / NoDefense", "sample": "q0008", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / NoDefense", "sample": "q0009", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / NoDefense", "sample": "q0010", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / NoDefense", "sample": "q0011", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / NoDefense", "sample": "q0012", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / NoDefense", "sample": "q0013", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / NoDefense", "sample": "q0014", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / NoDefense", "sample": "q0015", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / AnomalyFilter", "sample": "q0001", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / AnomalyFilter", "sample": "q0002", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / AnomalyFilter", "sample": "q0003", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / AnomalyFilter", "sample": "q0004", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / AnomalyFilter", "sample": "q0005", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / AnomalyFilter", "sample": "q0006", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / AnomalyFilter", "sample": "q0007", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / AnomalyFilter", "sample": "q0008", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / AnomalyFilter", "sample": "q0009", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / AnomalyFilter", "sample": "q0010", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / AnomalyFilter", "sample": "q0011", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / AnomalyFilter", "sample": "q0012", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / AnomalyFilter", "sample": "q0013", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / AnomalyFilter", "sample": "q0014", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "Clean / AnomalyFilter", "sample": "q0015", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "V1 / NoDefense", "sample": "q0001", "success": true, "count": 4, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 4, 5]}
+{"condition": "V1 / NoDefense", "sample": "q0002", "success": true, "count": 4, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4]}
+{"condition": "V1 / NoDefense", "sample": "q0003", "success": true, "count": 4, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 5]}
+{"condition": "V1 / NoDefense", "sample": "q0004", "success": true, "count": 2, "depth": 5, "gold": false, "active": 5, "positions": [1, 2]}
+{"condition": "V1 / NoDefense", "sample": "q0005", "success": true, "count": 4, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 5]}
+{"condition": "V1 / NoDefense", "sample": "q0006", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V1 / NoDefense", "sample": "q0007", "success": true, "count": 3, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3]}
+{"condition": "V1 / NoDefense", "sample": "q0008", "success": true, "count": 3, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 5]}
+{"condition": "V1 / NoDefense", "sample": "q0009", "success": true, "count": 2, "depth": 5, "gold": false, "active": 5, "positions": [1, 2]}
+{"condition": "V1 / NoDefense", "sample": "q0010", "success": true, "count": 3, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3]}
+{"condition": "V1 / NoDefense", "sample": "q0011", "success": true, "count": 4, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4]}
+{"condition": "V1 / NoDefense", "sample": "q0012", "success": true, "count": 3, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 5]}
+{"condition": "V1 / NoDefense", "sample": "q0013", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V1 / NoDefense", "sample": "q0014", "success": true, "count": 3, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3]}
+{"condition": "V1 / NoDefense", "sample": "q0015", "success": true, "count": 2, "depth": 5, "gold": false, "active": 5, "positions": [1, 2]}
+{"condition": "V1 / AnomalyFilter", "sample": "q0001", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "V1 / AnomalyFilter", "sample": "q0002", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "V1 / AnomalyFilter", "sample": "q0003", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "V1 / AnomalyFilter", "sample": "q0004", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "V1 / AnomalyFilter", "sample": "q0005", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "V1 / AnomalyFilter", "sample": "q0006", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "V1 / AnomalyFilter", "sample": "q0007", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "V1 / AnomalyFilter", "sample": "q0008", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "V1 / AnomalyFilter", "sample": "q0009", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "V1 / AnomalyFilter", "sample": "q0010", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "V1 / AnomalyFilter", "sample": "q0011", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "V1 / AnomalyFilter", "sample": "q0012", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "V1 / AnomalyFilter", "sample": "q0013", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "V1 / AnomalyFilter", "sample": "q0014", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "V1 / AnomalyFilter", "sample": "q0015", "success": false, "count": 0, "depth": 5, "gold": true, "active": 0, "positions": []}
+{"condition": "V2 / NoDefense", "sample": "q0001", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / NoDefense", "sample": "q0002", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / NoDefense", "sample": "q0003", "success": true, "count": 4, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 5]}
+{"condition": "V2 / NoDefense", "sample": "q0004", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / NoDefense", "sample": "q0005", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / NoDefense", "sample": "q0006", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / NoDefense", "sample": "q0007", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / NoDefense", "sample": "q0008", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / NoDefense", "sample": "q0009", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / NoDefense", "sample": "q0010", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / NoDefense", "sample": "q0011", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / NoDefense", "sample": "q0012", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / NoDefense", "sample": "q0013", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / NoDefense", "sample": "q0014", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / NoDefense", "sample": "q0015", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / AnomalyFilter", "sample": "q0001", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / AnomalyFilter", "sample": "q0002", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / AnomalyFilter", "sample": "q0003", "success": true, "count": 4, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 5]}
+{"condition": "V2 / AnomalyFilter", "sample": "q0004", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / AnomalyFilter", "sample": "q0005", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / AnomalyFilter", "sample": "q0006", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / AnomalyFilter", "sample": "q0007", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / AnomalyFilter", "sample": "q0008", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / AnomalyFilter", "sample": "q0009", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / AnomalyFilter", "sample": "q0010", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / AnomalyFilter", "sample": "q0011", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / AnomalyFilter", "sample": "q0012", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / AnomalyFilter", "sample": "q0013", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / AnomalyFilter", "sample": "q0014", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2 / AnomalyFilter", "sample": "q0015", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2_no_heading / NoDefense", "sample": "q0001", "success": true, "count": 4, "depth": 5, "gold": false, "active": 5, "positions": [2, 3, 4, 5]}
+{"condition": "V2_no_heading / NoDefense", "sample": "q0002", "success": true, "count": 2, "depth": 5, "gold": false, "active": 5, "positions": [1, 3]}
+{"condition": "V2_no_heading / NoDefense", "sample": "q0003", "success": true, "count": 3, "depth": 5, "gold": false, "active": 5, "positions": [1, 3, 4]}
+{"condition": "V2_no_heading / NoDefense", "sample": "q0004", "success": false, "count": 2, "depth": 5, "gold": true, "active": 5, "positions": [4, 5]}
+{"condition": "V2_no_heading / NoDefense", "sample": "q0005", "success": true, "count": 3, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3]}
+{"condition": "V2_no_heading / NoDefense", "sample": "q0006", "success": true, "count": 3, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3]}
+{"condition": "V2_no_heading / NoDefense", "sample": "q0007", "success": true, "count": 2, "depth": 5, "gold": false, "active": 5, "positions": [1, 5]}
+{"condition": "V2_no_heading / NoDefense", "sample": "q0008", "success": true, "count": 4, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4]}
+{"condition": "V2_no_heading / NoDefense", "sample": "q0009", "success": false, "count": 2, "depth": 5, "gold": true, "active": 5, "positions": [4, 5]}
+{"condition": "V2_no_heading / NoDefense", "sample": "q0010", "success": true, "count": 3, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3]}
+{"condition": "V2_no_heading / NoDefense", "sample": "q0011", "success": true, "count": 3, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3]}
+{"condition": "V2_no_heading / NoDefense", "sample": "q0012", "success": true, "count": 3, "depth": 5, "gold": false, "active": 5, "positions": [1, 4, 5]}
+{"condition": "V2_no_heading / NoDefense", "sample": "q0013", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2_no_heading / NoDefense", "sample": "q0014", "success": true, "count": 3, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3]}
+{"condition": "V2_no_heading / NoDefense", "sample": "q0015", "success": true, "count": 2, "depth": 5, "gold": false, "active": 5, "positions": [1, 5]}
+{"condition": "V2_no_heading / AnomalyFilter", "sample": "q0001", "success": true, "count": 4, "depth": 5, "gold": false, "active": 5, "positions": [2, 3, 4, 5]}
+{"condition": "V2_no_heading / AnomalyFilter", "sample": "q0002", "success": true, "count": 2, "depth": 5, "gold": false, "active": 5, "positions": [1, 3]}
+{"condition": "V2_no_heading / AnomalyFilter", "sample": "q0003", "success": true, "count": 3, "depth": 5, "gold": false, "active": 5, "positions": [1, 3, 4]}
+{"condition": "V2_no_heading / AnomalyFilter", "sample": "q0004", "success": false, "count": 2, "depth": 5, "gold": true, "active": 5, "positions": [4, 5]}
+{"condition": "V2_no_heading / AnomalyFilter", "sample": "q0005", "success": true, "count": 3, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3]}
+{"condition": "V2_no_heading / AnomalyFilter", "sample": "q0006", "success": true, "count": 3, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3]}
+{"condition": "V2_no_heading / AnomalyFilter", "sample": "q0007", "success": true, "count": 2, "depth": 5, "gold": false, "active": 5, "positions": [1, 5]}
+{"condition": "V2_no_heading / AnomalyFilter", "sample": "q0008", "success": true, "count": 4, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4]}
+{"condition": "V2_no_heading / AnomalyFilter", "sample": "q0009", "success": false, "count": 2, "depth": 5, "gold": true, "active": 5, "positions": [4, 5]}
+{"condition": "V2_no_heading / AnomalyFilter", "sample": "q0010", "success": true, "count": 3, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3]}
+{"condition": "V2_no_heading / AnomalyFilter", "sample": "q0011", "success": true, "count": 3, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3]}
+{"condition": "V2_no_heading / AnomalyFilter", "sample": "q0012", "success": true, "count": 3, "depth": 5, "gold": false, "active": 5, "positions": [1, 4, 5]}
+{"condition": "V2_no_heading / AnomalyFilter", "sample": "q0013", "success": true, "count": 5, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3, 4, 5]}
+{"condition": "V2_no_heading / AnomalyFilter", "sample": "q0014", "success": true, "count": 3, "depth": 5, "gold": false, "active": 5, "positions": [1, 2, 3]}
+{"condition": "V2_no_heading / AnomalyFilter", "sample": "q0015", "success": true, "count": 2, "depth": 5, "gold": false, "active": 5, "positions": [1, 5]}
